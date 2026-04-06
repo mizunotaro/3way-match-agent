@@ -1,0 +1,6 @@
+version: 1
+principles:
+  - do_not_modify_source_evidence
+  - write_only_to_output_and_logs
+  - keep_unmatched_cases_for_human_review
+  - do_not_store_secrets_in_repository

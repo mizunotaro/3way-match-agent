@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "cleanupPeriodDays": 7,
+  "includeGitInstructions": false,
+  "defaultMode": "acceptEdits",
+  "disableBypassPermissionsMode": "disable",
+  "enabledMcpjsonServers": [
+    "freee",
+    "kintone"
+  ],
+  "env": {
+    "TZ": "Asia/Tokyo",
+    "PYTHONUNBUFFERED": "1"
+  },
+  "permissions": {
+    "allow": [
+      "Read(./CLAUDE.md)",
+      "Read(./README.md)",
+      "Read(./.mcp.json)",
+      "Read(./config/**)",
+      "Read(./prompts/**)",
+      "Read(./schemas/**)",
+      "Read(./templates/**)",
+      "Read(./examples/**)",
+      "Read(./workspace/input/**)",
+      "Read(./workspace/output/**)",
+      "Read(./workspace/logs/**)",
+      "Read(./scripts/**)",
+      "Edit(./workspace/output/**)",
+      "Edit(./workspace/logs/**)",
+      "Bash(ls *)",
+      "Bash(find *)",
+      "Bash(cat *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(sed *)",
+      "Bash(grep *)",
+      "Bash(jq *)",
+      "Bash(date *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(mkdir *)",
+      "Bash(chmod *)",
+      "Bash(zip *)",
+      "Bash(unzip *)",
+      "Bash(python *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./workspace/.state/**)",
+      "Edit(./CLAUDE.md)",
+      "Edit(./README.md)",
+      "Edit(./config/**)",
+      "Edit(./prompts/**)",
+      "Edit(./schemas/**)",
+      "Edit(./templates/**)",
+      "Edit(./workspace/input/**)",
+      "Edit(./.env)",
+      "Edit(./.env.*)",
+      "Bash(rm -rf *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(sudo *)"
+    ]
+  }
+}

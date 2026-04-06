@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // Development-time configuration for OpenCode or compatible coding tools.
+  "model": "zai/glm-5",
+  "instructions": [
+    "Use repository root for development work.",
+    "Treat scaffolds/claude-runtime as a portable runtime template.",
+    "Do not hardcode organization-specific names.",
+    "Keep tests and docs updated when changing runtime behavior."
+  ]
+}

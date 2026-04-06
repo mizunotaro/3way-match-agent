@@ -1,0 +1,18 @@
+version: 1
+header_level:
+  primary_keys:
+    - purchase_request_no
+    - reference_number
+  secondary_keys:
+    - vendor_name
+    - total_amount
+    - document_date
+  amount_tolerance: 1
+  date_tolerance_days: 7
+statuses:
+  - matched
+  - partial_match
+  - needs_review_missing_order
+  - needs_review_missing_delivery
+  - needs_review_missing_invoice
+  - needs_review_value_mismatch

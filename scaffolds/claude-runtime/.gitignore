@@ -1,0 +1,12 @@
+.env
+.claude/settings.local.json
+workspace/input/evidence/*
+workspace/input/freee_exports/*
+workspace/input/kintone_exports/*
+workspace/output/match_results/*
+workspace/output/review_queue/*
+workspace/output/reports/*
+workspace/logs/*
+!**/.gitkeep
+workspace/.state/*
+!workspace/.state/.gitkeep

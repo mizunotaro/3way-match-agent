@@ -1,0 +1,8 @@
+{
+  "record_type": "order",
+  "purchase_request_no": "PR-001",
+  "reference_number": "PO-001",
+  "vendor_name": "Example Supplier",
+  "total_amount": 10000,
+  "document_date": "2026-03-01"
+}

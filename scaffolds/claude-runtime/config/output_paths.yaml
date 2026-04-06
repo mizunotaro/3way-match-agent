@@ -1,0 +1,9 @@
+version: 1
+paths:
+  raw_evidence_dir: ./workspace/input/evidence
+  freee_export_dir: ./workspace/input/freee_exports
+  kintone_export_dir: ./workspace/input/kintone_exports
+  match_result_dir: ./workspace/output/match_results
+  review_queue_dir: ./workspace/output/review_queue
+  report_dir: ./workspace/output/reports
+  log_dir: ./workspace/logs

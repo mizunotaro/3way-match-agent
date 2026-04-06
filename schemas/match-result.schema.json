@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/match-result.schema.json",
+  "title": "ThreeWayMatchResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "match_id",
+    "match_status",
+    "confidence",
+    "matched_keys",
+    "mismatch_reasons",
+    "source_refs",
+    "created_at"
+  ],
+  "properties": {
+    "match_id": {
+      "type": "string"
+    },
+    "match_status": {
+      "type": "string",
+      "enum": [
+        "MATCHED",
+        "MISSING_PO",
+        "MISSING_DELIVERY_NOTE",
+        "MISSING_INVOICE",
+        "VENDOR_MISMATCH",
+        "AMOUNT_MISMATCH",
+        "DATE_MISMATCH",
+        "KEY_MISSING",
+        "EXCEPTION_CONTRACT"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "matched_keys": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "mismatch_reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reviewed_by_human": {
+      "type": "boolean",
+      "default": false
+    },
+    "source_refs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kintone_record_id": {
+          "type": ["string", "null"]
+        },
+        "freee_po_id": {
+          "type": ["string", "null"]
+        },
+        "delivery_note_path": {
+          "type": ["string", "null"]
+        },
+        "invoice_path": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "notes": {
+      "type": ["string", "null"]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PurchaseRecord",
+  "type": "object",
+  "required": ["record_type", "vendor_name", "total_amount"],
+  "properties": {
+    "record_type": {"const": "order"},
+    "purchase_request_no": {"type": ["string", "null"]},
+    "reference_number": {"type": ["string", "null"]},
+    "vendor_name": {"type": "string"},
+    "total_amount": {"type": "number"},
+    "document_date": {"type": ["string", "null"]}
+  }
+}

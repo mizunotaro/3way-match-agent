@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "freee": {
+      "type": "stdio",
+      "command": "bash",
+      "args": [
+        "./scripts/freee_mcp.sh"
+      ]
+    },
+    "kintone": {
+      "type": "stdio",
+      "command": "bash",
+      "args": [
+        "./scripts/kintone_mcp.sh"
+      ]
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "timestamp": "20260406_190332",
+  "batch_id": null,
+  "total_count": 2,
+  "status_counts": {
+    "matched": 1,
+    "needs_review_missing_delivery": 1
+  },
+  "results": [
+    {
+      "bundle_key": "pr:pr0001",
+      "status": "matched",
+      "confidence": 1.0,
+      "reasons": [],
+      "matched_by": [
+        "purchase_request_no",
+        "vendor_name",
+        "total_amount"
+      ],
+      "purchase_order": {
+        "source_system": "freee",
+        "source_id": "po-1001",
+        "document_type": "purchase_order",
+        "reference_number": "PO-2026-001",
+        "purchase_request_no": "PR-0001",
+        "vendor_name": "Example Components Co., Ltd.",
+        "total_amount": "120000",
+        "currency": "JPY",
+        "issue_date": "2026-03-10",
+        "due_date": null,
+        "notes": null,
+        "line_items": [
+          {
+            "name": "Linear guide",
+            "quantity": "2",
+            "unit_price": "60000",
+            "amount": "120000",
+            "sku": "LG-100"
+          }
+        ],
+        "raw_payload": {
+          "source_system": "freee",
+          "source_id": "po-1001",
+          "document_type": "purchase_order",
+          "reference_number": "PO-2026-001",
+          "purchase_request_no": "PR-0001",
+          "vendor_name": "Example Components Co., Ltd.",
+          "total_amount": "120000",
+          "issue_date": "2026-03-10",
+          "line_items": [
+            {
+              "name": "Linear guide",
+              "quantity": "2",
+              "unit_price": "60000",
+              "amount": "120000",
+              "sku": "LG-100"
+            }
+          ]
+        }
+      },
+      "delivery_note": {
+        "source_system": "evidence",
+        "source_id": "dn-1001",
+        "document_type": "delivery_note",
+        "reference_number": "DN-2026-991",
+        "purchase_request_no": "PR-0001",
+        "vendor_name": "Example Components",
+        "total_amount": "120000",
+        "currency": "JPY",
+        "issue_date": "2026-03-15",
+        "due_date": null,
+        "notes": null,
+        "line_items": [],
+        "raw_payload": {
+          "source_system": "evidence",
+          "source_id": "dn-1001",
+          "document_type": "delivery_note",
+          "reference_number": "DN-2026-991",
+          "purchase_request_no": "PR-0001",
+          "vendor_name": "Example Components",
+          "total_amount": "120000",
+          "issue_date": "2026-03-15"
+        }
+      },
+      "invoice": {
+        "source_system": "evidence",
+        "source_id": "inv-1001",
+        "document_type": "invoice",
+        "reference_number": "INV-2026-411",
+        "purchase_request_no": "PR-0001",
+        "vendor_name": "Example Components Inc.",
+        "total_amount": "120000",
+        "currency": "JPY",
+        "issue_date": "2026-03-20",
+        "due_date": "2026-04-30",
+        "notes": null,
+        "line_items": [],
+        "raw_payload": {
+          "source_system": "evidence",
+          "source_id": "inv-1001",
+          "document_type": "invoice",
+          "reference_number": "INV-2026-411",
+          "purchase_request_no": "PR-0001",
+          "vendor_name": "Example Components Inc.",
+          "total_amount": "120000",
+          "issue_date": "2026-03-20",
+          "due_date": "2026-04-30"
+        }
+      }
+    },
+    {
+      "bundle_key": "pr:pr0002",
+      "status": "needs_review_missing_delivery",
+      "confidence": 0.4,
+      "reasons": [
+        "vendor_name_mismatch",
+        "amount_mismatch",
+        "missing_delivery_note"
+      ],
+      "matched_by": [
+        "purchase_request_no"
+      ],
+      "purchase_order": {
+        "source_system": "freee",
+        "source_id": "po-1002",
+        "document_type": "purchase_order",
+        "reference_number": "PO-2026-002",
+        "purchase_request_no": "PR-0002",
+        "vendor_name": "ABC Supplies Ltd.",
+        "total_amount": "50000",
+        "currency": "JPY",
+        "issue_date": "2026-03-11",
+        "due_date": null,
+        "notes": null,
+        "line_items": [],
+        "raw_payload": {
+          "source_system": "freee",
+          "source_id": "po-1002",
+          "document_type": "purchase_order",
+          "reference_number": "PO-2026-002",
+          "purchase_request_no": "PR-0002",
+          "vendor_name": "ABC Supplies Ltd.",
+          "total_amount": "50000",
+          "issue_date": "2026-03-11"
+        }
+      },
+      "delivery_note": null,
+      "invoice": {
+        "source_system": "evidence",
+        "source_id": "inv-1002",
+        "document_type": "invoice",
+        "reference_number": "INV-2026-412",
+        "purchase_request_no": "PR-0002",
+        "vendor_name": "ABC Supplies",
+        "total_amount": "55000",
+        "currency": "JPY",
+        "issue_date": "2026-03-22",
+        "due_date": null,
+        "notes": null,
+        "line_items": [],
+        "raw_payload": {
+          "source_system": "evidence",
+          "source_id": "inv-1002",
+          "document_type": "invoice",
+          "reference_number": "INV-2026-412",
+          "purchase_request_no": "PR-0002",
+          "vendor_name": "ABC Supplies",
+          "total_amount": "55000",
+          "issue_date": "2026-03-22"
+        }
+      }
+    }
+  ]
+}

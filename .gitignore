@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+.env.local
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Runtime artifacts
+scaffolds/claude-runtime/workspace/input/evidence/*
+scaffolds/claude-runtime/workspace/input/freee_exports/*
+scaffolds/claude-runtime/workspace/input/kintone_exports/*
+scaffolds/claude-runtime/workspace/output/match_results/*
+scaffolds/claude-runtime/workspace/output/review_queue/*
+scaffolds/claude-runtime/workspace/output/reports/*
+scaffolds/claude-runtime/workspace/logs/*
+!scaffolds/claude-runtime/**/.gitkeep
+# Claude local settings and MCP state
+.claude/settings.local.json
+.state/
+scaffolds/claude-runtime/workspace/.state/

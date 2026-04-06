@@ -1,0 +1,6 @@
+version: 1
+sources:
+  evidence_dir: ./workspace/input/evidence
+  freee_export_dir: ./workspace/input/freee_exports
+  kintone_export_dir: ./workspace/input/kintone_exports
+  timezone: Asia/Tokyo
